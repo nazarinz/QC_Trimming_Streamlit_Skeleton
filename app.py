@@ -4,7 +4,7 @@ from utils import db
 
 st.set_page_config(page_title='QC Trimming Cabin — ISUZU Traga Project Waji', page_icon='🛠️', layout='wide')
 
-st.title('🛠️ QC Trimming Cabin — ISUZU Traga')
+st.title('🛠️ QC Trimming Cabin — ISUZU Traga Project Waji')
 st.caption('Skeleton multipage app — Form Inspeksi • Rekap Harian • Rekap Bulanan • Master Data')
 
 db.init_db()
