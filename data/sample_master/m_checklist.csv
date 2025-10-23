@@ -1,0 +1,10 @@
+item_checklist_id,series,station,part_code,check_item,method,spec_ref,default_severity,is_critical
+CHK-0001,ISUZU Traga,Trimming Cabin,DRT-LH,Klip lengkap,visual,WI-TRIM-01,Major,0
+CHK-0002,ISUZU Traga,Trimming Cabin,DRT-LH,Celah & flush sesuai,visual,WI-TRIM-01,Major,0
+CHK-0003,ISUZU Traga,Trimming Cabin,DRT-RH,Klip lengkap,visual,WI-TRIM-01,Major,0
+CHK-0004,ISUZU Traga,Trimming Cabin,DRT-RH,Celah & flush sesuai,visual,WI-TRIM-01,Major,0
+CHK-0005,ISUZU Traga,Trimming Cabin,SEAT,Torque bolt seat sesuai,torque,WI-TRIM-05,Critical,1
+CHK-0006,ISUZU Traga,Trimming Cabin,RFL,Posisi & kerapian,visual,WI-TRIM-03,Major,0
+CHK-0007,ISUZU Traga,Trimming Cabin,RFL,Stain/kotor,visual,WI-TRIM-03,Minor,0
+CHK-0008,ISUZU Traga,Trimming Cabin,DBH,Fitting & rattle,visual,WI-TRIM-04,Major,0
+CHK-0009,ISUZU Traga,Trimming Cabin,DBH,Fastener lengkap,visual,WI-TRIM-04,Major,0

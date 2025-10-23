@@ -1,0 +1,8 @@
+defect_code,defect_name,severity,category,example_note
+TRIM-001,Misalignment panel,Major,Fitting,Panel tidak rata
+TRIM-002,Gap di atas spec,Major,Fitting,Gap > spec di sisi A
+CLP-002,Missing clip,Major,Fastener,Klip hilang
+SCR-001,Scratch/Scuff,Minor,Appearance,Baret pada permukaan
+SFT-001,Torque out of spec,Critical,Safety,Torsi tidak sesuai spec
+STN-001,Stain/kotor,Minor,Appearance,Noda pada part
+FST-001,Fastener loose/missing,Major,Fastener,Baut kendor/hilang
